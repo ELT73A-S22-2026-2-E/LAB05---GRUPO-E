@@ -74,7 +74,8 @@ void setup() {
   dht.begin();
 
   uint64_t mac = ESP.getEfuseMac();
-  snprintf(clientId, sizeof(clientId), "lab05-%s-%04X", GRUPO, (uint16_t)(mac >> 32));
+  snprintf(clientId, sizeof(clientId), "lab05-%s-%04X%04X", GRUPO,
+         (uint16_t)(mac >> 32), (uint16_t)(esp_random() & 0xFFFF));
 
   conectarWiFi();
   mqtt.setServer(MQTT_HOST, MQTT_PORTA);
