@@ -1,0 +1,19 @@
+[
+    {
+        "id": "4a9c5c8a9338731b",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "name": "temperatura",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "payload.t",
+        "targetType": "msg",
+        "statusVal": "temperatura",
+        "statusType": "auto",
+        "x": 470,
+        "y": 300,
+        "wires": []
+    }
+]
